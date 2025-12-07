@@ -1,0 +1,96 @@
+.sobre-title {
+  text-align: center;
+  font-size: 3rem;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.sobre-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 30px;
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: 15px;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.05);
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+.sobre-intro {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.sobre-intro img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #fff;
+  box-shadow: 0 0 12px #fff2;
+}
+
+.sobre-intro p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #e0e0e0;
+}
+
+/* Subtítulos das seções */
+.sobre-subtitle {
+  font-size: 2rem;
+  margin-top: 40px;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #fff3;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+/* Skills em lista */
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.skills-list li {
+  list-style: none;
+  background-color: #1c1c1c;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 500;
+  color: #fff;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.05);
+  transition: background 0.3s;
+}
+
+.skills-list li:hover {
+  background-color: #272727;
+}
+
+/* Curiosidades */
+.curiosidades-list {
+  margin-top: 15px;
+  padding-left: 20px;
+}
+
+.curiosidades-list li {
+  margin-bottom: 10px;
+  list-style: circle;
+  color: #ccc;
+}
+
+/* Animação suave */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
